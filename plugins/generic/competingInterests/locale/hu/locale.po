@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: hu\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Összeférhetetlenség Plugin"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Ez a plugin új mezőt ad az Összeférhetetlenséghez a beküldésekhez, és lehetőséget ad arra, hogy kötelezővé vagy opcionálissá tegye [karbantartja: Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Ne kérjen összeférhetetlenségi nyilatkozatokat"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Összeférhetetlenségi nyilatkozat szükséges"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Ehhez a beküldéshez nem adtak hozzá összeférhetetlenséget."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Összeférhetetlenség"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "A folyóiratok megkövetelik a szerzőktől és a bírálóktól, hogy nyilatkozzanak arról, van-e összeférhetetlenségük a kutatásukkal kapcsolatban (lásd <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Szabályzatunkat</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Kérjük, adja meg a cikk összeférhetetlenségi nyilatkozatát."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Összeférhetetlenségi Szabályzat"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Új beküldés jött létre. Kérjük, adjon hozzá további részleteket, vagy <a href=\"{$cancelUrl}\">törölje</a>."

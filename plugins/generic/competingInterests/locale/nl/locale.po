@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: nl\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Belangenverstrengeling Plugin"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Deze plugin voegt een nieuw veld voor Belangenverstrengeling toe aan inzendingen en biedt de mogelijkheid om dit veld verplicht of optioneel te maken [onderhouden door Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Geen verklaringen van belangenverstrengeling vereisen"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Verklaring belangenverstrengeling verplicht"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Er zijn geen belangenverstrengelingen toegevoegd voor deze inzending."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Belangenverstrengeling"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Tijdschriften vereisen dat auteurs en reviewers verklaren of zij belangenverstrengeling hebben met betrekking tot hun onderzoek (zie <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Ons beleid</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Voer a.u.b. de verklaring omtrent belangenverstrengeling in."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Beleid inzake belangenverstrengeling"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Een nieuwe inzending is aangemaakt. Voeg meer details toe, of <a href=\"{$cancelUrl}\">verwijder</a> het."

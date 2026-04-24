@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: vi\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Plugin Xung đột Lợi ích"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Plugin này thêm trường mới cho Xung đột Lợi ích vào các bài nộp và cho phép đặt nó là bắt buộc hoặc tùy chọn [được duy trì bởi Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Không yêu cầu tuyên bố xung đột lợi ích"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Yêu cầu tuyên bố xung đột lợi ích"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Không có xung đột lợi ích nào được thêm cho bài nộp này."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Xung đột Lợi ích"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Tạp chí yêu cầu tác giả và người đánh giá tuyên bố liệu họ có bất kỳ xung đột lợi ích nào liên quan đến nghiên cứu của họ hay không (xem <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Chính sách của chúng tôi</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Vui lòng nhập tuyên bố xung đột lợi ích của bài báo."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Chính sách Xung đột Lợi ích"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Một bài nộp mới đã được tạo. Vui lòng thêm chi tiết hoặc <a href=\"{$cancelUrl}\">xóa</a> nó."

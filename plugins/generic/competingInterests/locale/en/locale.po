@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: \n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Competing Interests Plugin"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "This plugin is adding new field for Competing Interests to Submissions and give the ability to make it mandatory field or optional [maintained by Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Do not require CI statements"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Competing Interests Statement required"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "No competing interests have been added for this submission."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Competing Interests"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Journals require authors and reviewers to declare if they have any competing interests with regard to their research (see <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Our Policy</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Please enter your article's competing interests statement."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Competing Interests Policy"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "A new submission has been created. Please add more details to it, or <a href=\"{$cancelUrl}\">delete</a> it. "

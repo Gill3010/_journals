@@ -1,0 +1,23 @@
+# Configuraciones Sensibles
+.env
+config.inc.php
+config.php
+wp-config.php
+
+# Llaves SSH y Certificados
+*.pem
+*.key
+*.pub
+id_rsa*
+id_ed25519*
+mmmacarr3010
+mmmacarr3010.pub
+
+# Logs y Caché
+error_log
+cache/
+_files/
+
+# Carpetas Públicas / Subidas de usuarios
+public/
+wp-content/uploads/

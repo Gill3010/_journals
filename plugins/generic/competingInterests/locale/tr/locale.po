@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: tr\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Çıkar Çatışması Eklentisi"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Bu eklenti, gönderimlere Çıkar Çatışması için yeni bir alan ekler ve bunu zorunlu veya isteğe bağlı hale getirme olanağı sağlar [Ubiquity/Paradigm tarafından sürdürülmektedir]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Çıkar çatışması beyanı gerektirme"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Çıkar çatışması beyanı gerekli"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Bu gönderim için herhangi bir çıkar çatışması eklenmemiştir."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Çıkar Çatışmaları"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Dergiler, yazarların ve hakemlerin araştırmalarıyla ilgili herhangi bir çıkar çatışması olup olmadığını beyan etmelerini gerektirir (bkz. <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Politikamız</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Lütfen makalenin çıkar çatışması beyanını girin."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Çıkar Çatışması Politikası"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Yeni bir gönderim oluşturuldu. Lütfen daha fazla ayrıntı ekleyin veya <a href=\"{$cancelUrl}\">silin</a>."

@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: fi\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Eturistiriita-laajennus"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Tämä laajennus lisää uuden kentän eturistiriidoille lähetyksiin ja antaa mahdollisuuden tehdä siitä pakollinen tai valinnainen [ylläpitäjä Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Älä vaadi eturistiriitalausuntoja"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Eturistiriitalausunto vaaditaan"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Tälle lähetykselle ei ole lisätty eturistiriitoja."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Eturistiriidat"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Lehdet vaativat kirjoittajia ja arvioijia ilmoittamaan, onko heillä eturistiriitoja tutkimuksensa suhteen (katso <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Käytäntömme</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Anna artikkelin eturistiriitalausunto."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Eturistiriitakäytäntö"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Uusi lähetys on luotu. Lisää siihen lisätietoja tai <a href=\"{$cancelUrl}\">poista</a> se."

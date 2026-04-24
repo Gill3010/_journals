@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: ro\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Plugin Conflicte de Interese"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Acest plugin adaugă un câmp nou pentru Conflicte de Interese la trimiteri și oferă posibilitatea de a-l face obligatoriu sau opțional [menținut de Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Nu solicita declarații de conflict de interese"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Declarație de conflict de interese necesară"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Nu au fost adăugate conflicte de interese pentru această trimitere."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Conflicte de Interese"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Revistele solicită autorilor și recenzenților să declare dacă au conflicte de interese în legătură cu cercetarea lor (vezi <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Politica noastră</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Vă rugăm să introduceți declarația de conflict de interese a articolului."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Politica de Conflict de Interese"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "A fost creată o nouă trimitere. Vă rugăm să adăugați mai multe detalii sau să o <a href=\"{$cancelUrl}\">ștergeți</a>."

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE scheduled_tasks SYSTEM "../../../lib/pkp/dtd/scheduledTasks.dtd">
+
+<scheduled_tasks>
+	<task class="APP\plugins\generic\publicationCertificate\tasks\SendPublicationCertificates">
+		<descr>Send publication certificates to authors of recently published articles.</descr>
+		<frequency minute="1"/>
+	</task>
+</scheduled_tasks>
+

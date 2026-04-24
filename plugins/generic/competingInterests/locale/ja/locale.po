@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: ja\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "利益相反プラグイン"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "このプラグインは投稿に利益相反の新しいフィールドを追加し、必須またはオプションにする機能を提供します[Ubiquity/Paradigmによって保守]。"
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "利益相反の申告を要求しない"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "利益相反の申告が必要"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "この投稿には利益相反が追加されていません。"
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "利益相反"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "ジャーナルは著者と査読者に、研究に関して利益相反があるかどうかを申告することを求めています（<button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">当社のポリシー</button>を参照）"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "論文の利益相反の申告を入力してください。"
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "利益相反ポリシー"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "新しい投稿が作成されました。詳細を追加するか、<a href=\"{$cancelUrl}\">削除</a>してください。"

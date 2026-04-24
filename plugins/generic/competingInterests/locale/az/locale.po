@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: az\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Maraqların toqquşması plagini"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Bu plagin təqdimatlar üçün Maraqların toqquşması üçün yeni sahə əlavə edir və onu məcburi və ya ixtiyari etmək imkanı verir [Ubiquity/Paradigm tərəfindən dəstəklənir]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Maraqların toqquşması bəyanatları tələb etməyin"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Maraqların toqquşması bəyanatı tələb olunur"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Bu təqdimat üçün heç bir maraqların toqquşması əlavə edilməyib."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Maraqların toqquşması"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Jurnallar müəlliflərdən və rəyçilərdən tədqiqatları ilə bağlı maraqların toqquşmasının olub-olmadığını bəyan etmələrini tələb edir (bax <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Bizim siyasətimiz</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Zəhmət olmasa məqalənin maraqların toqquşması bəyanatını daxil edin."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Maraqların toqquşması siyasəti"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Yeni təqdimat yaradıldı. Zəhmət olmasa daha çox təfərrüat əlavə edin və ya <a href=\"{$cancelUrl}\">silin</a>."

@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: es\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Plugin de Conflictos de Intereses"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Este plugin añade un nuevo campo para Conflictos de Intereses a las presentaciones y permite hacerlo obligatorio u opcional [mantenido por Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "No requerir declaraciones de conflictos de intereses"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Declaración de conflictos de intereses requerida"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "No se han añadido conflictos de intereses para esta presentación."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Conflictos de Intereses"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Las revistas requieren que autores y revisores declaren si tienen conflictos de intereses con respecto a su investigación (ver <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Nuestra política</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Por favor, ingrese la declaración de conflictos de intereses del artículo."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Política de conflictos de intereses"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Se ha creado una nueva presentación. Por favor, añada más detalles o <a href=\"{$cancelUrl}\">elimínela</a>."

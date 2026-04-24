@@ -1,0 +1,33 @@
+#
+msgid ""
+msgstr "Language: sr@latin\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Dodatak za konkurentne interese"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Ovaj dodatak dodaje novo polje za konkurentne interese u podneske i daje mogućnost da ono postane obavezno ili opciono [održava Ubikuiti/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Ne zahtevajte CI izjave"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Potrebna je izjava o konkurentskim interesima"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Nijedan konkurentski interes nije dodat za ovu prijavu."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Konkurentni interesi"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Časopisi zahtevaju od autora i recenzenata da se izjasne da li imaju suprotstavljene interese u vezi sa svojim istraživanjem (pogledajte <button tipe=\"button\" class=\"pop-up-button\" id=\"cipolici-btn\">Našu politiku</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Unesite izjavu o konkurentskim interesima vašeg članka."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Politika konkurentskih interesa"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Nova prijava je kreirana.Dodajte mu više detalja ili ga <a href=\"{$cancelUrl}\">izbrišite</a>."

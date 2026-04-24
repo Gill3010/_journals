@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: el\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Πρόσθετο Σύγκρουσης Συμφερόντων"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Αυτό το πρόσθετο προσθέτει ένα νέο πεδίο για τη Σύγκρουση Συμφερόντων στις υποβολές και δίνει τη δυνατότητα να το κάνετε υποχρεωτικό ή προαιρετικό [συντηρείται από Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Να μην απαιτούνται δηλώσεις σύγκρουσης συμφερόντων"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Απαιτείται δήλωση σύγκρουσης συμφερόντων"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Δεν έχουν προστεθεί συγκρούσεις συμφερόντων για αυτή την υποβολή."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Σύγκρουση Συμφερόντων"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Τα περιοδικά απαιτούν από τους συγγραφείς και τους κριτές να δηλώσουν εάν έχουν οποιαδήποτε σύγκρουση συμφερόντων σχετικά με την έρευνά τους (δείτε <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Την πολιτική μας</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Παρακαλώ εισάγετε τη δήλωση σύγκρουσης συμφερόντων του άρθρου."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Πολιτική Σύγκρουσης Συμφερόντων"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Δημιουργήθηκε μια νέα υποβολή. Παρακαλώ προσθέστε περισσότερες λεπτομέρειες ή <a href=\"{$cancelUrl}\">διαγράψτε</a> την."

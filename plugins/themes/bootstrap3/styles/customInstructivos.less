@@ -1,0 +1,479 @@
+/* Estilos para la sección de instructivos (PDF y Video) */
+
+/* Layout: revistas mantienen ancho original, instructivos flotan a la derecha */
+.journals-editors-layout {
+    position: relative;
+    margin-top: 20px;
+    overflow: visible;
+}
+
+.journals-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+/* En desktop: instructivos flotan a la derecha sin afectar el ancho de las revistas */
+@media (min-width: 992px) {
+
+    /* Hacer que el contenedor sea más ancho para acomodar ambos elementos */
+    .journals-editors-layout {
+        display: block;
+        /* Cambiar a block para mejor control */
+        position: relative;
+    }
+
+    .journals-wrapper {
+        width: 100%;
+        /* Las revistas mantienen su ancho original completo */
+        margin-right: 410px;
+        /* Espacio para instructivos (380px) + gap (30px) */
+    }
+
+    /* Asegurar que las revistas mantengan su ancho original */
+    .journals-wrapper .journals {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .journals-wrapper .media-body {
+        max-width: 100% !important;
+    }
+
+    .editors-column {
+        position: absolute !important;
+        top: 50px !important;
+        right: -400px !important;
+        /* Mover completamente a la derecha, fuera del contenedor */
+        width: 380px !important;
+        max-width: 380px;
+        margin: 0;
+        z-index: 10;
+    }
+
+    /* Si hay más espacio disponible, ajustar para aprovecharlo mejor */
+    @media (min-width: 1200px) {
+        .editors-column {
+            right: -450px !important;
+            /* Más espacio en pantallas grandes */
+        }
+    }
+
+    @media (min-width: 1400px) {
+        .editors-column {
+            right: -500px !important;
+            /* Aún más espacio en pantallas muy grandes */
+        }
+    }
+}
+
+/* Sección principal (reutiliza estilos de editores para mantener consistencia) */
+.editors-section {
+    background-color: #ffffff;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 24px 18px 28px;
+    margin: 0;
+    box-shadow: 0 10px 30px rgba(10, 45, 77, 0.08);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (min-width: 992px) {
+    .editors-section {
+        padding: 28px 22px 32px;
+    }
+}
+
+.editors-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.editors-header h2 {
+    margin: 0;
+    font-weight: 600;
+    color: #00bcd4;
+    letter-spacing: 0.4px;
+    font-size: 1.4em;
+}
+
+.editors-header .lead {
+    margin: 6px auto 0;
+    max-width: 100%;
+    color: #4d5f72;
+    font-size: 0.95em;
+    line-height: 1.4;
+}
+
+@media (min-width: 992px) {
+    .editors-header {
+        margin-bottom: 24px;
+    }
+
+    .editors-header h2 {
+        font-size: 1.5em;
+    }
+
+    .editors-header .lead {
+        font-size: 1em;
+    }
+}
+
+/* Contenedor principal de instructivos */
+.instructivos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* Sección PDF */
+.instructivo-pdf {
+    background: #f8f9fa;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.3s ease;
+}
+
+.instructivo-pdf:hover {
+    border-color: #00bcd4;
+    box-shadow: 0 8px 20px rgba(10, 45, 77, 0.1);
+    transform: translateY(-2px);
+}
+
+@media (min-width: 992px) {
+    .instructivo-pdf {
+        padding: 24px;
+        margin-bottom: 24px;
+    }
+}
+
+/* Icono de PDF */
+.instructivo-pdf__icon {
+    font-size: 3em;
+    color: #00bcd4;
+    flex-shrink: 0;
+    line-height: 1;
+}
+
+@media (max-width: 767px) {
+    .instructivo-pdf {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .instructivo-pdf__icon {
+        font-size: 2.5em;
+    }
+}
+
+/* Contenido del PDF */
+.instructivo-pdf__content {
+    flex: 1;
+}
+
+.instructivo-pdf__title {
+    margin: 0 0 8px 0;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #0a2d4d;
+    line-height: 1.3;
+}
+
+@media (min-width: 992px) {
+    .instructivo-pdf__title {
+        font-size: 1.25em;
+        margin-bottom: 10px;
+    }
+}
+
+.instructivo-pdf__description {
+    margin: 0 0 16px 0;
+    color: #4d5f72;
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+@media (min-width: 992px) {
+    .instructivo-pdf__description {
+        font-size: 0.95em;
+        margin-bottom: 18px;
+    }
+}
+
+/* Acciones (botones) */
+.instructivo-pdf__actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 767px) {
+    .instructivo-pdf__actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .instructivo-pdf__actions .btn {
+        width: 100%;
+    }
+}
+
+/* Botón Ver PDF */
+.instructivo-pdf__btn-view {
+    background-color: #00bcd4 !important;
+    border-color: #00bcd4 !important;
+    color: #ffffff !important;
+    padding: 10px 20px !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.instructivo-pdf__btn-view:hover,
+.instructivo-pdf__btn-view:focus {
+    background-color: #009bb2 !important;
+    border-color: #009bb2 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 188, 212, 0.3);
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+/* Botón Descargar */
+.instructivo-pdf__btn-download {
+    background-color: #ffffff !important;
+    border: 2px solid #00bcd4 !important;
+    color: #00bcd4 !important;
+    padding: 10px 20px !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.instructivo-pdf__btn-download:hover,
+.instructivo-pdf__btn-download:focus {
+    background-color: #00bcd4 !important;
+    border-color: #00bcd4 !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 188, 212, 0.2);
+    text-decoration: none !important;
+}
+
+/* Separador visual */
+.instructivos-separator {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+.instructivos-separator__text {
+    display: inline-block;
+    background: #ffffff;
+    padding: 0 15px;
+    color: #4d5f72;
+    font-weight: 600;
+    font-size: 0.95em;
+    position: relative;
+    z-index: 1;
+}
+
+.instructivos-separator::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #e0e0e0;
+    z-index: 0;
+}
+
+@media (max-width: 767px) {
+    .instructivos-separator {
+        margin: 16px 0;
+    }
+}
+
+/* Sección Video */
+.instructivo-video {
+    margin-top: 0;
+}
+
+.instructivo-video__header {
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+@media (min-width: 992px) {
+    .instructivo-video__header {
+        margin-bottom: 18px;
+    }
+}
+
+.instructivo-video__title {
+    margin: 0 0 6px 0;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #0a2d4d;
+    line-height: 1.3;
+}
+
+@media (min-width: 992px) {
+    .instructivo-video__title {
+        font-size: 1.25em;
+        margin-bottom: 8px;
+    }
+}
+
+.instructivo-video__description {
+    margin: 0;
+    color: #4d5f72;
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+@media (min-width: 992px) {
+    .instructivo-video__description {
+        font-size: 0.95em;
+    }
+}
+
+/* Contenedor del video */
+.video-container {
+    width: 100%;
+    position: relative;
+    padding-bottom: 56.25%;
+    /* 16:9 aspect ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #000;
+    box-shadow: 0 6px 18px rgba(10, 45, 77, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.video-container:hover {
+    box-shadow: 0 10px 30px rgba(10, 45, 77, 0.15);
+}
+
+/* Estilos del elemento video */
+.video-instructivo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    outline: none;
+}
+
+/* Mejoras para accesibilidad y UX */
+.video-instructivo:focus {
+    outline: 3px solid #00bcd4;
+    outline-offset: 2px;
+}
+
+/* Estilos para el mensaje de fallback */
+.video-container p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 8px;
+    max-width: 90%;
+}
+
+.video-container a {
+    color: #00bcd4;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.video-container a:hover {
+    color: #009bb2;
+}
+
+/* Estilos para el layout lateral - ajustes adicionales */
+@media (min-width: 992px) {
+    .editors-column .editors-section {
+        margin-bottom: 0;
+    }
+}
+
+/* Responsive: tablets y móviles */
+@media (max-width: 991px) {
+
+    /* En tablets y móviles, las columnas se apilan */
+    .journals-editors-layout {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .journals-wrapper {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .editors-column {
+        flex: 1 1 100%;
+        width: 100%;
+        margin-top: 30px;
+        position: relative !important;
+        right: auto !important;
+    }
+
+    .editors-column .editors-section {
+        margin-top: 0;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .editors-section {
+        padding: 20px 16px 24px;
+    }
+
+    .editors-header {
+        margin-bottom: 16px;
+    }
+
+    .editors-header h2 {
+        font-size: 1.3em;
+    }
+
+    .editors-header .lead {
+        font-size: 0.9em;
+    }
+
+    .video-container {
+        border-radius: 6px;
+    }
+
+    .video-instructivo {
+        border-radius: 6px;
+    }
+
+    .instructivo-pdf {
+        border-radius: 10px;
+    }
+}

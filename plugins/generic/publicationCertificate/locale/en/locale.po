@@ -1,0 +1,80 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Publication Certificate Plugin\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 12:00:00\n"
+"PO-Revision-Date: 2024-01-01 12:00:00\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.publicationCertificate.displayName"
+msgstr "Publication Certificate"
+
+msgid "plugins.generic.publicationCertificate.description"
+msgstr "This plugin automatically sends a publication certificate via email to authors when their article is published."
+
+msgid "plugins.generic.publicationCertificate.email.name"
+msgstr "Publication Certificate"
+
+msgid "plugins.generic.publicationCertificate.email.description"
+msgstr "This email is automatically sent to authors when their article is officially published."
+
+msgid "plugins.generic.publicationCertificate.email.subject"
+msgstr "Publication Certificate - {$submissionTitle}"
+
+msgid "plugins.generic.publicationCertificate.email.body"
+msgstr ""
+"<p><strong>Date:</strong> {$currentDate}</p>\n"
+"<p><strong>Dear {$recipientName}:</strong></p>\n"
+"<p>We are pleased to inform you that your article entitled <strong>\"{$submissionTitle}\"</strong> has been officially published in the specialized and indexed journal <strong>{$contextName}</strong>, <strong>{$journalIssn}</strong> corresponding to volume <strong>{$issueVolume}</strong>, number <strong>{$issueNumber}</strong>, of the year <strong>{$issueYear}</strong>, with publication date <strong>{$publicationDate}</strong>.</p>\n"
+"<p>Below, we provide you with the essential metadata of your publication:</p>\n"
+"<ul>\n"
+"<li><strong>Author(s):</strong> {$authorsWithOrcid}</li>\n"
+"<li><strong>DOI:</strong> {$articleDoi}</li>\n"
+"<li><strong>Pages:</strong> {$startingPage}–{$endingPage}</li>\n"
+"<li><strong>Access URL:</strong> <a href=\"{$submissionPublishedUrl}\">{$submissionPublishedUrl}</a></li>\n"
+"</ul>\n"
+"<p>We thank you for your valuable contribution and hope to continue counting on your participation in future editions.</p>\n"
+"<p>Sincerely,</p>\n"
+"<p><strong>{$senderName}</strong><br />\n"
+"<strong>{$editorRole}</strong><br />\n"
+"<strong>{$senderEmail}</strong></p>"
+
+msgid "plugins.generic.publicationCertificate.variable.currentDate"
+msgstr "Current system date"
+
+msgid "plugins.generic.publicationCertificate.variable.journalIssn"
+msgstr "Journal ISSN (online or print)"
+
+msgid "plugins.generic.publicationCertificate.variable.issueVolume"
+msgstr "Issue volume"
+
+msgid "plugins.generic.publicationCertificate.variable.issueNumber"
+msgstr "Issue number"
+
+msgid "plugins.generic.publicationCertificate.variable.issueYear"
+msgstr "Issue year"
+
+msgid "plugins.generic.publicationCertificate.variable.publicationDate"
+msgstr "Exact publication date of the article"
+
+msgid "plugins.generic.publicationCertificate.variable.authorsWithOrcid"
+msgstr "Complete list of authors with ORCID and affiliation"
+
+msgid "plugins.generic.publicationCertificate.variable.articleDoi"
+msgstr "Article DOI"
+
+msgid "plugins.generic.publicationCertificate.variable.startingPage"
+msgstr "Starting page of the article"
+
+msgid "plugins.generic.publicationCertificate.variable.endingPage"
+msgstr "Ending page of the article"
+
+msgid "plugins.generic.publicationCertificate.variable.editorRole"
+msgstr "Editor role/title"
+
+msgid "plugins.generic.publicationCertificate.editorRole.default"
+msgstr "Editor"
+

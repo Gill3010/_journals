@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: nb\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Plugin for interessekonflikter"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Denne plugin legger til et nytt felt for interessekonflikter til innsendinger og gir mulighet til å gjøre det obligatorisk eller valgfritt [vedlikeholdes av Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Ikke krev erklæringer om interessekonflikter"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Erklæring om interessekonflikter påkrevd"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Det er ikke lagt til interessekonflikter for denne innsendingen."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Interessekonflikter"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Tidsskrifter krever at forfattere og anmeldere erklærer om de har interessekonflikter i forhold til sin forskning (se <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Vår policy</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Vennligst skriv inn artikkelens erklæring om interessekonflikter."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Policy for interessekonflikter"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "En ny innsending er opprettet. Vennligst legg til flere detaljer eller <a href=\"{$cancelUrl}\">slett</a> den."

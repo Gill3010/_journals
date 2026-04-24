@@ -1,0 +1,83 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Publication Certificate Plugin\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 12:00:00\n"
+"PO-Revision-Date: 2024-01-01 12:00:00\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.publicationCertificate.displayName"
+msgstr "Certificado de Publicación"
+
+msgid "plugins.generic.publicationCertificate.description"
+msgstr "Este plugin envía automáticamente un certificado de publicación por correo electrónico a los autores cuando su artículo es publicado."
+
+msgid "plugins.generic.publicationCertificate.email.name"
+msgstr "Certificado de Publicación"
+
+msgid "plugins.generic.publicationCertificate.email.description"
+msgstr "Este correo electrónico se envía automáticamente a los autores cuando su artículo es publicado oficialmente."
+
+msgid "plugins.generic.publicationCertificate.email.subject"
+msgstr "Certificado de Publicación - {$submissionTitle}"
+
+msgid "plugins.generic.publicationCertificate.email.body"
+msgstr ""
+"<p><strong>Fecha:</strong> {$currentDate}</p>\n"
+"<p><strong>Estimado/a {$recipientName}:</strong></p>\n"
+"<p>Nos complace informarle que su artículo titulado <strong>\"{$submissionTitle}\"</strong> ha sido oficialmente publicado en la revista especializada e indexada <strong>{$contextName}</strong>, <strong>{$journalIssn}</strong> correspondiente al volumen <strong>{$issueVolume}</strong>, número <strong>{$issueNumber}</strong>, del año <strong>{$issueYear}</strong>, con fecha de publicación <strong>{$publicationDate}</strong>.</p>\n"
+"<p>A continuación, le proporcionamos los metadatos esenciales de su publicación:</p>\n"
+"<ul>\n"
+"<li><strong>Autor(es):</strong> {$authorsWithOrcid}</li>\n"
+"<li><strong>DOI:</strong> {$articleDoi}</li>\n"
+"<li><strong>Páginas:</strong> {$startingPage}–{$endingPage}</li>\n"
+"<li><strong>URL de acceso:</strong> <a href=\"{$submissionPublishedUrl}\">{$submissionPublishedUrl}</a></li>\n"
+"</ul>\n"
+"<p>Agradecemos su valiosa contribución y esperamos seguir contando con su participación en futuras ediciones.</p>\n"
+"<p>Atentamente,</p>\n"
+"<p><strong>{$senderName}</strong><br />\n"
+"<strong>{$editorRole}</strong><br />\n"
+"<strong>{$senderEmail}</strong></p>"
+
+msgid "plugins.generic.publicationCertificate.variable.currentDate"
+msgstr "Fecha actual del sistema"
+
+msgid "plugins.generic.publicationCertificate.variable.journalIssn"
+msgstr "ISSN de la revista (online o print)"
+
+msgid "plugins.generic.publicationCertificate.variable.issueVolume"
+msgstr "Volumen del número"
+
+msgid "plugins.generic.publicationCertificate.variable.issueNumber"
+msgstr "Número del issue"
+
+msgid "plugins.generic.publicationCertificate.variable.issueYear"
+msgstr "Año del número"
+
+msgid "plugins.generic.publicationCertificate.variable.publicationDate"
+msgstr "Fecha exacta de publicación del artículo"
+
+msgid "plugins.generic.publicationCertificate.variable.authorsWithOrcid"
+msgstr "Lista completa de autores con ORCID y afiliación"
+
+msgid "plugins.generic.publicationCertificate.variable.articleDoi"
+msgstr "DOI del artículo"
+
+msgid "plugins.generic.publicationCertificate.variable.startingPage"
+msgstr "Página inicial del artículo"
+
+msgid "plugins.generic.publicationCertificate.variable.endingPage"
+msgstr "Página final del artículo"
+
+msgid "plugins.generic.publicationCertificate.variable.editorRole"
+msgstr "Cargo/título del editor"
+
+msgid "plugins.generic.publicationCertificate.task.name"
+msgstr "Enviar Certificados de Publicación"
+
+msgid "plugins.generic.publicationCertificate.editorRole.default"
+msgstr "Editor"
+

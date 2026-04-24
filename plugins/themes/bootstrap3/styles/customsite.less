@@ -1,0 +1,1118 @@
+/* Estilos generales para el logo */
+a.navbar-brand.navbar-brand-logo {
+    max-width: 75px !important;
+    height: 150px !important;
+}
+
+/* Adaptación para tablets */
+@media (max-width: 768px) {
+    a.navbar-brand.navbar-brand-logo {
+        max-width: 60px !important;
+        height: 120px !important;
+    }
+}
+
+/* Adaptación para móviles */
+@media (max-width: 480px) {
+    a.navbar-brand.navbar-brand-logo {
+        max-width: 50px !important;
+        height: 100px !important;
+    }
+}
+
+/* Estilos para el título de Relatic */
+.title-relatic {
+    display: flex;
+    color: #ffffff !important;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 600px;
+    padding: 10px;
+    font-weight: 600;
+    opacity: 0;
+    animation: fadeInUp 1s ease-out 0.5s forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -40%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* Ocultar en pantallas de hasta 1024px (tabletas y móviles) */
+@media (max-width: 1024px) {
+    .title-relatic {
+        display: none;
+    }
+}
+
+/* Estilos para el menú de registro y administrador*/
+ul.dropdown-menu.dropdown-menu-right {
+    background-color: #00bcd4 !important;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+}
+
+legend {
+    color: #00bcd4 !important;
+    font-weight: 500;
+}
+
+fieldset.identity label {
+    color: #00bcd4 !important;
+}
+
+fieldset.consent {
+    color: #00bcd4 !important;
+}
+
+fieldset.login label {
+    color: #00bcd4 !important;
+}
+
+ul#navigationUser.nav.nav-pills.tab-list.pull-right a {
+    color: #ffffff !important;
+    transition: all 0.3s ease !important;
+    font-weight: 500;
+}
+
+ul#navigationUser.nav.nav-pills.tab-list.pull-right a:hover {
+    color: #0a2d4d !important;
+    background-color: #00bcd4;
+    border-radius: 6px;
+}
+
+/* Estilos para registrarse e iniciar sesión solicitar roles */
+li.list-group-item.context {
+    background: #ffffff;
+    border: 2px solid #00bcd4;
+    border-radius: 8px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+li.list-group-item.context:hover {
+    transform: translateY(-2px);
+    border-color: #00acc1;
+}
+
+h4.list-group-item-heading {
+    color: #00bcd4 !important;
+    font-weight: 600;
+}
+
+li.list-group-item.context p {
+    color: #333333 !important;
+}
+
+li.list-group-item.context a {
+    color: #00bcd4 !important;
+    font-weight: 500;
+}
+
+li.list-group-item.context label {
+    color: #333333 !important;
+}
+
+li.active {
+    color: #00bcd4 !important;
+    background-color: rgba(0, 188, 212, 0.1);
+}
+
+ol.breadcrumb {
+    background: #ffffff !important;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+ol.breadcrumb a {
+    color: #00bcd4 !important;
+}
+
+button.btn.btn-primary {
+    background: #00bcd4 !important;
+    color: #ffffff !important;
+    font-weight: 500;
+    border: 1px solid #00bcd4 !important;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+button.btn.btn-primary:hover {
+    background: #00acc1 !important;
+    transform: translateY(-1px);
+}
+
+a.btn.btn-default {
+    color: #00bcd4 !important;
+    font-weight: 500;
+    background: #ffffff !important;
+    border: 1px solid #00bcd4 !important;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+a.btn.btn-default:hover {
+    background: #00bcd4 !important;
+    color: #ffffff !important;
+    transform: translateY(-1px);
+}
+
+div#main-content.page.page_login label,
+a {
+    color: #00bcd4 !important;
+}
+
+/* Estilo para el botón navbar-toggle colapsado */
+button.navbar-toggle.collapsed {
+    transition: all 0.3s ease;
+    border-color: #00bcd4;
+}
+
+button.navbar-toggle.collapsed:hover {
+    background-color: #00bcd4;
+    border-color: #00acc1;
+}
+
+header#headerNavigationContainer.navbar.navbar-default {
+    background: #00bcd4;
+    border-bottom: none;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 9999 !important;
+    /* Force header above all content */
+}
+
+/* Ensure parent has relative positioning for absolute children context */
+.pkp_structure_page {
+    position: relative;
+    background: #ffffff;
+}
+
+nav#nav-menu.navbar-collapse.collapse {
+    background: #00bcd4;
+    border: none;
+}
+
+/* Mobile Menu Positioning Fix */
+@media (max-width: 768px) {
+    nav#nav-menu.navbar-collapse {
+        position: absolute;
+        /* Increased top offset to avoid covering logo text */
+        top: 165px;
+        left: 0;
+        width: 100%;
+        z-index: 10000;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        max-height: 60vh;
+        overflow-y: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    nav#nav-menu.navbar-collapse {
+        /* Increased top offset for smaller mobile screens */
+        top: 145px;
+    }
+}
+
+nav#nav-menu.navbar-collapse.collapse.in {
+    /* Ensure openness doesn't get hidden */
+    overflow-y: auto !important;
+}
+
+nav#nav-menu.navbar-collapse.collapse a {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+/* Ensure dropdowns are well above everything else */
+ul.dropdown-menu {
+    z-index: 10000 !important;
+}
+
+/* Fix for carousel stacking */
+.carousel {
+    z-index: 1;
+    /* Keep carousel low */
+    position: relative;
+}
+
+/* Estilos para los colores de fondo */
+.container-fluid {
+    background: #00bcd4;
+}
+
+.pkp_structure_page {
+    background: #ffffff;
+}
+
+/* Estilos para los botones de los manuales */
+a.btn.btn-primary {
+    background: #00bcd4 !important;
+    color: #ffffff !important;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+a.btn.btn-primary:hover {
+    background: #00acc1 !important;
+    transform: translateY(-1px);
+}
+
+a.btn.btn-primary:hover {
+    color: #0a2d4d !important;
+}
+
+/* Estilos para botones en impact-journals - mismo comportamiento que nav-pills */
+.impact-journals a.btn.btn-primary:hover {
+    color: #0a2d4d !important;
+}
+
+/* Estilos para botones en specialized-journals - mismo comportamiento que nav-pills */
+.specialized-journals a.btn.btn-primary:hover {
+    color: #0a2d4d !important;
+}
+
+/* Estilos para el menú (Vista de escritorio) */
+#main-navigation.nav.navbar-nav {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+#main-navigation.nav.navbar-nav a {
+    text-align: center;
+    display: inline-block;
+    font-weight: 500;
+    padding: 12px 20px;
+    transition: all 0.3s ease;
+    color: #ffffff;
+    border-radius: 6px;
+    margin: 0 2px;
+}
+
+#main-navigation.nav.navbar-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-1px);
+}
+
+/* Estilos para la vista móvil */
+@media (max-width: 768px) {
+    #main-navigation.nav.navbar-nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #main-navigation.nav.navbar-nav a {
+        display: block;
+        width: 90%;
+        box-sizing: border-box;
+        padding: 15px 0;
+        margin: 2px 0;
+    }
+}
+
+/* Estilos para el título revistas con animación moderna */
+.page-header {
+    border-bottom: none !important;
+    position: relative;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    opacity: 0;
+    animation: slideInFromLeft 0.8s ease-out forwards;
+}
+
+@keyframes slideInFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.page-header::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, #00bcd4, rgba(0, 188, 212, 0.3));
+    border-radius: 1px;
+    animation: expandWidth 1s ease-out 0.5s forwards;
+    transform: scaleX(0);
+    transform-origin: left;
+}
+
+@keyframes expandWidth {
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.page-header h1,
+.page-header h2 {
+    color: #00bcd4 !important;
+    font-weight: 600;
+}
+
+.page-header strong {
+    color: #00bcd4 !important;
+}
+
+/* Estilos para las portadas con animación AOS */
+.media-left {
+    opacity: 0;
+    animation: zoomInFade 1s ease-out forwards;
+}
+
+@keyframes zoomInFade {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.contenedor-padre {
+    overflow: visible;
+}
+
+/* Estilos para el contenido de los cards */
+.media-heading a {
+    color: #00bcd4 !important;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.media-heading a:hover {
+    color: #00acc1 !important;
+}
+
+.media-body {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slideUpFade 0.8s ease-out forwards;
+
+    background: #ffffff !important;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 24px;
+    margin: 15px 0;
+    transition: all 0.3s ease;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+@keyframes slideUpFade {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.media-body:hover {
+    transform: translateY(-3px);
+    border-color: #00bcd4;
+}
+
+.media-body p {
+    color: #333333 !important;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.media-body strong {
+    color: #00bcd4 !important;
+    font-weight: 600;
+}
+
+.nav.nav-pills a {
+    background: #00bcd4 !important;
+    /* color: #ffffff; */
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+    margin: 0 2px;
+}
+
+.nav.nav-pills a {
+    color: #ffffff !important;
+}
+
+.nav.nav-pills a:hover {
+    color: #0a2d4d !important;
+    transform: translateY(-1px);
+}
+
+/* Media Queries para mejorar visualización en pantallas pequeñas */
+@media (max-width: 768px) {
+    .media-body {
+        padding: 20px;
+        margin: 12px 0;
+    }
+
+    .media-heading a,
+    .media-body p {
+        font-size: 1rem;
+        word-wrap: break-word;
+    }
+}
+
+@media (max-width: 480px) {
+    .media-body {
+        padding: 16px;
+        margin: 10px 0;
+    }
+
+    .media-heading a,
+    .media-body p {
+        font-size: 0.95rem;
+    }
+}
+
+/* Estilos para bloque personalizado */
+#customblock-nosotros.pkp_block.block_custom {
+    opacity: 0;
+    animation: fadeInScale 1s ease-out 0.3s forwards;
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.pkp_block.block_custom {
+    background: #ffffff;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.pkp_block.block_custom:hover {
+    transform: translateY(-3px);
+    border-color: #00bcd4;
+}
+
+#customblock-nosotros h2.title {
+    background: #00bcd4;
+    color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin: -20px -20px 20px -20px;
+    font-weight: 600;
+}
+
+.content {
+    color: #333333 !important;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+/* Estilos para cuando el usuario navega dentro del menú */
+#main-content.page.page_about p,
+#main-content.page.page_about h3,
+#main-content.page.page_about strong {
+    color: #333333 !important;
+    font-weight: 400;
+}
+
+#main-content.page.page_about h3 {
+    color: #00bcd4 !important;
+    font-weight: 600;
+}
+
+.page.page_about_publishing_system {
+    color: #333333 !important;
+}
+
+.page.page_about_publishing_system a {
+    color: #00bcd4 !important;
+    font-weight: 500;
+}
+
+/* Estilos para el pie de página */
+footer.footer a {
+    color: #ffffff !important;
+    transition: color 0.3s ease;
+}
+
+footer.footer a:hover {
+    color: #00bcd4 !important;
+}
+
+.footer {
+    background: #0a2d4d !important;
+    padding: 40px 0;
+}
+
+.footer p {
+    color: #ffffff !important;
+    font-weight: 400;
+    font-size: 14px !important;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Animaciones generales para elementos con AOS */
+[data-aos="fade-up"] {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s ease;
+}
+
+[data-aos="fade-up"].aos-animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+[data-aos="zoom-in"] {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.6s ease;
+}
+
+[data-aos="zoom-in"].aos-animate {
+    opacity: 1;
+    transform: scale(1);
+}
+
+[data-aos="fade-in"] {
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+[data-aos="fade-in"].aos-animate {
+    opacity: 1;
+}
+
+/* Mejoras de accesibilidad y UX */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+button,
+.btn {
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+button:focus,
+.btn:focus {
+    outline: 2px solid #00bcd4;
+    outline-offset: 2px;
+}
+
+/* ==========================================
+   Impact Journals Specific Styles
+   ========================================== */
+.impact-journals {
+
+    .media-object {
+        /* Default desktop styles moved from inline */
+        width: 200px !important;
+        min-width: 200px;
+        height: auto;
+        border-radius: 4px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        object-fit: cover;
+        display: block;
+    }
+
+    .issn-info {
+        margin-top: 15px;
+        font-size: 13px;
+        color: #00bcd4;
+        /* Numbers now turquoise */
+        font-weight: 500;
+
+        .issn-label {
+            color: #00bcd4;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .separator {
+            margin: 0 8px;
+            color: #00bcd4;
+            /* Also make separator turquoise for uniformity */
+            opacity: 0.6;
+        }
+    }
+
+    .journal-actions-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .actions {
+        .btn+.btn {
+            margin-left: 10px;
+        }
+    }
+
+    .indexing-logos {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        flex-wrap: wrap;
+
+        .label-text {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #444;
+            margin-right: 8px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .clarivate-group {
+            display: flex;
+            align-items: center;
+        }
+
+        .clarivate-text {
+            font-size: 11px;
+            color: #555;
+            margin-left: 4px;
+            font-weight: 600;
+        }
+
+        img {
+            width: auto;
+        }
+
+        .logo-lg {
+            height: 25px;
+        }
+
+        .logo-sm {
+            height: 25px;
+        }
+
+        .logo-xl {
+            height: 40px;
+        }
+    }
+
+    /* Mobile Styles */
+    @media (max-width: 767px) {
+
+        /* Force stacking of media object */
+        .media-left,
+        .media-body {
+            display: block !important;
+            width: 100% !important;
+            text-align: center;
+        }
+
+        .media-left {
+            margin-bottom: 20px;
+            padding-right: 0;
+
+            a {
+                display: inline-block;
+            }
+
+            .media-object {
+                margin: 0 auto;
+                width: 240px !important;
+                min-width: 240px;
+                height: auto;
+                object-fit: cover;
+                display: block;
+                /* Slightly larger on mobile for better impact */
+            }
+        }
+
+        .journal-actions-container {
+            flex-direction: column;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .actions {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+
+            .btn {
+                width: 100%;
+                margin-left: 0 !important;
+                margin-bottom: 10px;
+            }
+
+            .btn+.btn {
+                margin-left: 0 !important;
+            }
+        }
+
+        .indexing-logos {
+            justify-content: center;
+            width: 100%;
+            gap: 15px;
+        }
+    }
+}
+
+/* ==========================================
+   Specialized Journals Styles
+   ========================================== */
+.specialized-journals {
+
+    .media-object {
+        /* Default desktop styles moved from inline */
+        width: 200px !important;
+        min-width: 200px;
+        height: auto;
+        border-radius: 4px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        object-fit: cover;
+        display: block;
+    }
+
+    .journal-actions-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .actions {
+        .btn+.btn {
+            margin-left: 10px;
+        }
+    }
+
+    .indexing-logos {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        flex-wrap: wrap;
+
+        .label-text {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #444;
+            margin-right: 8px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        img {
+            width: auto;
+        }
+
+        .logo-lg {
+            height: 25px;
+        }
+
+        .logo-sm {
+            height: 25px;
+        }
+
+        .logo-xl {
+            height: 40px;
+        }
+    }
+
+    /* Desktop Styles - Hacer las tarjetas más anchas y rectangulares */
+    @media (min-width: 992px) {
+        .media {
+            margin-right: -280px;
+            /* Extender 280px hacia la derecha */
+        }
+
+        .media-body {
+            max-width: calc(100% + 280px) !important;
+            /* Aumentar ancho en 280px */
+        }
+    }
+
+    @media (min-width: 1200px) {
+        .media {
+            margin-right: -330px;
+            /* Extender 330px en pantallas grandes */
+        }
+
+        .media-body {
+            max-width: calc(100% + 330px) !important;
+            /* Aumentar ancho en 330px */
+        }
+    }
+
+    @media (min-width: 1400px) {
+        .media {
+            margin-right: -380px;
+            /* Extender 380px en pantallas extra grandes */
+        }
+
+        .media-body {
+            max-width: calc(100% + 380px) !important;
+            /* Aumentar ancho en 380px */
+        }
+    }
+
+    /* Mobile Styles - Match Impact Journals */
+    @media (max-width: 767px) {
+
+        /* Force stacking of media object */
+        .media-left,
+        .media-body {
+            display: block !important;
+            width: 100% !important;
+            text-align: center;
+        }
+
+        .media-left {
+            margin-bottom: 20px;
+            padding-right: 0;
+
+            a {
+                display: inline-block;
+            }
+
+            .media-object {
+                margin: 0 auto;
+                width: 240px !important;
+                min-width: 240px;
+                height: auto;
+                object-fit: cover;
+                display: block;
+                /* Slightly larger on mobile for better impact */
+            }
+        }
+
+        .journal-actions-container {
+            flex-direction: column;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .actions {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+
+            .btn {
+                width: 100%;
+                margin-left: 0 !important;
+                margin-bottom: 10px;
+            }
+
+            .btn+.btn {
+                margin-left: 0 !important;
+            }
+        }
+
+        .indexing-logos {
+            justify-content: center;
+            width: 100%;
+            gap: 15px;
+        }
+    }
+}
+
+/* ==========================================
+   Convenio Journals Styles - IDENTICAL TO SPECIALIZED
+   ========================================== */
+.convenio-journals {
+    .media-object {
+        width: 200px !important;
+        min-width: 200px;
+        height: auto;
+        border-radius: 4px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        object-fit: cover;
+        display: block;
+    }
+
+    .journal-actions-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .actions {
+        .btn+.btn {
+            margin-left: 10px;
+        }
+    }
+
+    .indexing-logos {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        flex-wrap: wrap;
+
+        .label-text {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #444;
+            margin-right: 8px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        img {
+            width: auto;
+        }
+
+        .logo-lg {
+            height: 25px;
+        }
+
+        .logo-sm {
+            height: 25px;
+        }
+
+        .logo-xl {
+            height: 40px;
+        }
+    }
+
+    /* Desktop Styles - Hacer las tarjetas más anchas y rectangulares */
+    @media (min-width: 992px) {
+        .media {
+            margin-right: -280px;
+        }
+
+        .media-body {
+            max-width: calc(100% + 280px) !important;
+        }
+    }
+
+    @media (min-width: 1200px) {
+        .media {
+            margin-right: -330px;
+        }
+
+        .media-body {
+            max-width: calc(100% + 330px) !important;
+        }
+    }
+
+    @media (min-width: 1400px) {
+        .media {
+            margin-right: -380px;
+        }
+
+        .media-body {
+            max-width: calc(100% + 380px) !important;
+        }
+    }
+
+    /* Mobile Styles - Match Specialized Journals */
+    @media (max-width: 767px) {
+        .media-left,
+        .media-body {
+            display: block !important;
+            width: 100% !important;
+            text-align: center;
+        }
+
+        .media-left {
+            margin-bottom: 20px;
+            padding-right: 0;
+
+            a {
+                display: inline-block;
+            }
+
+            .media-object {
+                margin: 0 auto;
+                width: 240px !important;
+                min-width: 240px;
+                height: auto;
+                object-fit: cover;
+                display: block;
+            }
+        }
+
+        .journal-actions-container {
+            flex-direction: column;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .actions {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+
+            .btn {
+                width: 100%;
+                margin-left: 0 !important;
+                margin-bottom: 10px;
+            }
+
+            .btn+.btn {
+                margin-left: 0 !important;
+            }
+        }
+
+        .indexing-logos {
+            justify-content: center;
+            width: 100%;
+            gap: 15px;
+        }
+    }
+}

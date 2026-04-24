@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: sv\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Insticksprogram för intressekonflikter"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Detta insticksprogram lägger till ett nytt fält för intressekonflikter i inskickade manuskript och ger möjligheten att göra det obligatoriskt eller valfritt [underhålls av Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Kräv inte uttalande om intressekonflikter"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Uttalande om intressekonflikter krävs"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Inga intressekonflikter har lagts till för detta manuskript."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Intressekonflikter"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Tidskrifter kräver att författare och granskare deklarerar om de har några intressekonflikter gällande sin forskning (se <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Vår policy</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Vänligen ange artikelns uttalande om intressekonflikter."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Policy för intressekonflikter"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Ett nytt manuskript har skapats. Vänligen lägg till fler detaljer, eller <a href=\"{$cancelUrl}\">radera</a> det."

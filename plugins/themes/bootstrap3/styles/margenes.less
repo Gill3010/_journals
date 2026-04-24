@@ -1,0 +1,188 @@
+/* Estilos generales para el logo */
+a.navbar-brand.navbar-brand-logo {
+    max-width: 75px !important;
+    height: 150px !important;
+}
+
+/* Adaptación para tablets */
+@media (max-width: 768px) {
+    a.navbar-brand.navbar-brand-logo {
+        max-width: 60px !important;
+        height: 120px !important;
+    }
+}
+
+/* Adaptación para móviles */
+@media (max-width: 480px) {
+    a.navbar-brand.navbar-brand-logo {
+        max-width: 50px !important;
+        height: 100px !important;
+    }
+}
+
+/* Estilos para el título de Relatic */
+.title-relatic {
+    display: flex;
+    color: #253ED8 !important;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 600px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Ocultar en pantallas de hasta 1024px (tabletas y móviles) */
+@media (max-width: 1024px) {
+    .title-relatic {
+        display: none;
+    }
+}
+
+/* Estilos  para evitar el espaciado de arriba en el Banner de la revista*/
+.navbar {
+    margin: 0;
+    padding: 0;
+
+}
+
+
+/* Estilos para la parte de arriba donde esta el logo */
+.container-fluid {
+    background: #99CC33 !important;
+    border-bottom: 1px solid #99CC33 !important;
+}
+
+.container-fluid>.row {
+    background-color: #99CC33 !important;
+}
+
+/* Estilos para el menú de navegación Registrarseu Entrar */
+ul#navigationUser.nav.nav-pills.tab-list.pull-right {
+    background: #99CC33 !important;
+}
+
+/* Estilos para el menú de navegación vista móvil hamburguesa */
+button.navbar-toggle.collapsed {
+    background-color: #99CC33 !important;
+    border: none !important;
+}
+
+/* Estilos para el menú de abajo donde esta el motor de búsqueda*/
+
+ul#main-navigation.nav.navbar-nav {
+    background: #ffff !important;
+    border: none !important;
+}
+
+nav#nav-menu.navbar-collapse.collapse {
+    background: #99CC33 !important;
+    border: none !important;
+}
+
+/* Estilo general para navbar-nav  aquí es donde se centra y se hace responsive*/
+#nav-menu .navbar-nav {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Estilo para los enlaces */
+#nav-menu .navbar-nav a {
+    color: #99CC33 !important;
+}
+
+/* Responsive para pantallas pequeñas: menú hamburguesa */
+@media (max-width: 767px) {
+    #nav-menu .navbar-nav {
+        flex-direction: column;
+        align-items: center;
+        /* Centra verticalmente los ítems */
+    }
+}
+
+/* Estilos para el título de la página */
+header.page-header h2 {
+    color: #99CC33 !important;
+    font-weight: bold !important;
+}
+
+/*Estilos para el buscador incluye el botón de buscar*/
+
+// input.form-control {
+//     border: 1px solid #ff4c1c !important;
+// }
+
+button.btn.btn-default {
+    background: #ffff !important;
+    color: #99CC33 !important;
+
+}
+
+button.btn.btn-default:hover {
+    background: #2FA4E7 !important;
+    color: white !important;
+
+}
+
+/* Aquí empiezan los estilos de la barra lateral */
+#customblock-scientia-iter.pkp_block.block_custom h2.title {
+    background: #99CC33 !important;
+    color: white !important;
+
+}
+
+.pkp_block.block_keyword_cloud h2.title {
+    background: #99CC33 !important;
+    color: white !important;
+}
+
+#customblock-indexaciones.pkp_block.block_custom h2.title {
+    background: #99CC33 !important;
+    color: white !important;
+}
+
+.content {
+    border: 1px solid #99CC33 !important;
+}
+
+.pkp_block.block_information h2.title {
+    background: #99CC33 !important;
+    color: white !important;
+}
+
+.pkp_block.block_language h2.title {
+    background: #99CC33 !important;
+    color: white !important;
+}
+
+.pkp_block.block_web_feed h2.title {
+    background: #99CC33 !important;
+    color: white !important;
+}
+
+/** Estilos para el pie de página */
+.footer {
+    background: #000000DE !important;
+    color: white !important;
+}
+
+footer h3 {
+    color: white !important;
+}
+
+/* Separación entre botones de galeradas en lista de artículos (PDF, XML, etc.) */
+.issue-toc a.galley-link,
+.media-list a.galley-link {
+    margin-right: 8px !important;
+}
+
+.issue-toc a.galley-link:last-child,
+.media-list a.galley-link:last-child {
+    margin-right: 0 !important;
+}

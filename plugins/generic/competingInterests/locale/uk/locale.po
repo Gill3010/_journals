@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: uk\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "Плагін конфлікту інтересів"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "Цей плагін додає нове поле для конфлікту інтересів до подань і надає можливість зробити його обов'язковим або необов'язковим [підтримується Ubiquity/Paradigm]."
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "Не вимагати заяви про конфлікт інтересів"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "Потрібна заява про конфлікт інтересів"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "Для цього подання не додано конфліктів інтересів."
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "Конфлікт інтересів"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "Журнали вимагають від авторів і рецензентів заявити, чи є у них конфлікт інтересів щодо їх дослідження (див. <button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">Наша політика</button> )"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "Будь ласка, введіть заяву про конфлікт інтересів статті."
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "Політика конфлікту інтересів"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "Створено нове подання. Будь ласка, додайте більше деталей або <a href=\"{$cancelUrl}\">видаліть</a> його."

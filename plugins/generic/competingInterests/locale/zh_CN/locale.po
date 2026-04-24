@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-05-30T15:49:00-07:00\n"
+"PO-Revision-Date: 2020-05-30T15:49:00-07:00\n"
+"Language: zh_CN\n"
+
+msgid "plugins.generic.competingInterests.displayName"
+msgstr "利益冲突插件"
+
+msgid "plugins.generic.competingInterests.description"
+msgstr "此插件为投稿添加了一个新的利益冲突字段，并提供将其设置为必填或可选的功能[由Ubiquity/Paradigm维护]。"
+
+msgid "manager.sections.competingInterestsNotRequired"
+msgstr "不要求利益冲突声明"
+
+msgid "plugins.generic.competingInterests.required"
+msgstr "需要利益冲突声明"
+
+msgid "plugins.generic.competingInterests.errorMessage"
+msgstr "此投稿尚未添加利益冲突。"
+
+msgid "manager.submissions.competingInterests.title"
+msgstr "利益冲突"
+
+msgid "manager.submissions.competingInterests.description"
+msgstr "期刊要求作者和审稿人声明他们是否对其研究存在利益冲突（参见<button type=\"button\" class=\"pop-up-button\" id=\"cipolicy-btn\">我们的政策</button>）"
+
+msgid "manager.submissions.competingInterests.error"
+msgstr "请输入文章的利益冲突声明。"
+
+msgid "manager.setup.competingInterestsPolicy"
+msgstr "利益冲突政策"
+
+msgid "plugins.importexport.quickSubmit.addSubmission.notification"
+msgstr "已创建新投稿。请添加更多详细信息，或<a href=\"{$cancelUrl}\">删除</a>它。"

@@ -1,0 +1,439 @@
+/* Estilos para el Carrusel de Editores de Élite - Relatic Panamá */
+
+#carouselExample {
+    width: 100%;
+    margin: 0;
+    margin-top: -25px;
+    /* Forzar subida para eliminar espacio blanco */
+    position: relative;
+    overflow: hidden;
+    /* Opción: Azul Institucional Premium - Fondo oscuro coherente con el Footer */
+    background: linear-gradient(to right, #051626, #0a2d4d, #051626);
+    min-height: 480px;
+    /* Aumentado ligeramente para acomodar nuevos elementos */
+    box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Contenedor del Slide */
+.editor-slide-container {
+    padding: 60px 40px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.editor-content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 60px;
+}
+
+/* Columna de Imagen */
+.editor-image-col {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.editor-img-frame {
+    width: 220px;
+    height: 300px;
+    /* Formato Retrato Ejecutivo */
+    border-radius: 12px;
+    overflow: hidden;
+    border: 3px solid #FFD700;
+    /* Borde dorado de élite */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    background-color: #0a2d4d;
+    transition: transform 0.3s ease;
+}
+
+.editor-img-frame:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 188, 212, 0.2);
+    /* Resplandor Cyan sutil al hover */
+}
+
+.editor-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Badge Institucional en Móvil */
+.institution-badge-mobile {
+    margin-bottom: 20px;
+    background: #00bcd4;
+    /* Cyan Institucional */
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 1.1em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(0, 188, 212, 0.3);
+
+    .glyphicon-star {
+        color: #FFD700;
+        /* Estrella dorada */
+        margin-right: 5px;
+    }
+}
+
+/* Columna de Información */
+.editor-info-col {
+    flex: 1;
+    min-width: 300px;
+    color: #fff;
+    text-align: left;
+}
+
+/* Badge Institucional en Escritorio */
+.institution-badge {
+    display: inline-block;
+    background: linear-gradient(90deg, #00bcd4, #00acc1);
+    color: #fff;
+    padding: 8px 24px;
+    border-radius: 4px;
+    font-size: 1.25em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+    border-left: 5px solid #FFD700;
+    /* Detalle dorado */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+    .glyphicon-star {
+        color: #FFD700;
+        /* Estrella dorada */
+        margin-right: 8px;
+    }
+}
+
+.editor-name {
+    font-size: 2.8em;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    line-height: 1.1;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Título Académico */
+.editor-title {
+    display: block;
+    font-size: 0.5em;
+    /* 50% del H2 */
+    color: #00bcd4;
+    /* Cyan Institucional */
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 2px;
+}
+
+/* Rol del Editor (Pill) */
+.role-wrapper {
+    margin-bottom: 20px;
+}
+
+.editor-role-pill {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: rgba(255, 215, 0, 0.1);
+    /* Fondo dorado translúcido */
+    border: 1px solid #FFD700;
+    color: #FFD700;
+    /* Texto Dorado */
+    font-size: 1.1em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 50px;
+    /* Pill shape */
+    transition: all 0.3s ease;
+}
+
+.editor-role-pill:hover {
+    background-color: #FFD700;
+    color: #0a2d4d;
+    /* Texto oscuro al hover */
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.editor-affiliation {
+    font-size: 1.2em;
+    font-weight: 400;
+    color: #e0e0e0;
+    margin: 0 0 20px 0;
+    font-style: italic;
+    border-left: 3px solid #00bcd4;
+    /* Línea de acento Cyan */
+    padding-left: 15px;
+}
+
+.editor-bio {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #bdc3c7;
+    margin-bottom: 0;
+    max-width: 700px;
+    font-weight: 300;
+    text-align: justify;
+}
+
+/* Sección de Contacto */
+.editor-contact {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.95em;
+    color: #bdc3c7;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.contact-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    text-decoration: none !important;
+    color: #bdc3c7;
+    cursor: pointer;
+}
+
+.contact-item:hover,
+.contact-item:focus {
+    color: #00bcd4;
+    /* Cyan al hover */
+    transform: translateY(-2px);
+}
+
+.contact-item .label-text {
+    font-weight: 700;
+    color: #00bcd4;
+    /* Cyan para etiquetas */
+    text-transform: uppercase;
+    font-size: 0.8em;
+    letter-spacing: 1px;
+}
+
+.contact-item .glyphicon {
+    color: #00bcd4;
+}
+
+.separator {
+    color: rgba(255, 255, 255, 0.2);
+}
+
+
+/* --- Indicadores y Controles --- */
+
+.carousel-indicators {
+    bottom: 20px;
+}
+
+.carousel-indicators li {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    margin: 0 6px;
+    transition: all 0.3s ease;
+}
+
+.carousel-indicators .active {
+    background-color: #00bcd4;
+    /* Cyan activo */
+    border-color: #00bcd4;
+    transform: scale(1.2);
+}
+
+.carousel-control {
+    width: 6%;
+    background: none !important;
+    color: #fff;
+    opacity: 0.4;
+}
+
+.carousel-control:hover {
+    color: #00bcd4;
+    opacity: 1;
+}
+
+.carousel-control .glyphicon-chevron-left,
+.carousel-control .glyphicon-chevron-right {
+    background: rgba(10, 45, 77, 0.6);
+    /* Fondo azul oscuro semi-transparente */
+    padding: 15px;
+    border-radius: 50%;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Media query para pantallas medianas y tablets (<= 992px) */
+@media (max-width: 992px) {
+    .editor-content-wrapper {
+        gap: 30px;
+        max-width: 95%;
+    }
+
+    .editor-name {
+        font-size: 2.4em;
+    }
+
+    .editor-img-frame {
+        width: 200px;
+        height: 270px;
+    }
+}
+
+/* Media query para pantallas pequeñas (tablets verticales y móviles) */
+@media (max-width: 768px) {
+    #carouselExample {
+        height: auto;
+        min-height: auto;
+        /* Permitir que la altura se ajuste al contenido */
+        padding-bottom: 50px;
+        /* Espacio para indicadores */
+    }
+
+    .editor-slide-container {
+        padding: 30px 15px 40px 15px;
+    }
+
+    .editor-content-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .editor-info-col {
+        text-align: center;
+        width: 100%;
+        min-width: unset;
+        /* Reset min-width */
+    }
+
+    .editor-img-frame {
+        width: 180px;
+        height: 240px;
+        margin: 0 auto;
+    }
+
+    .editor-name {
+        font-size: 2em;
+    }
+
+    .editor-bio {
+        font-size: 1em;
+        text-align: center;
+        width: 100%;
+    }
+
+    .editor-affiliation {
+        border-left: none;
+        padding-left: 0;
+        border-bottom: 2px solid #00bcd4;
+        display: inline-block;
+        padding-bottom: 5px;
+        margin-bottom: 15px;
+    }
+
+    .editor-contact {
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .separator {
+        display: none;
+    }
+
+    /* Mostrar flechas laterales en móvil, ajustadas */
+    .carousel-control {
+        display: block;
+        /* Volver a mostrar */
+        width: 10%;
+        /* Área de toque más amplia */
+    }
+
+    .carousel-control .glyphicon-chevron-left,
+    .carousel-control .glyphicon-chevron-right {
+        padding: 10px;
+        /* Círculo más pequeño */
+        font-size: 15px;
+        /* Icono más pequeño */
+        margin-top: -15px;
+    }
+
+    /* Asegurar que los indicadores sean fáciles de pulsar */
+    .carousel-indicators {
+        bottom: 10px;
+        margin-bottom: 0;
+    }
+
+    .carousel-indicators li {
+        width: 14px;
+        height: 14px;
+        margin: 0 5px;
+    }
+}
+
+/* Media query para móviles pequeños (<= 480px) */
+@media (max-width: 480px) {
+    .editor-img-frame {
+        width: 150px;
+        height: 200px;
+    }
+
+    .editor-name {
+        font-size: 1.6em;
+    }
+
+    .editor-title {
+        font-size: 0.45em;
+        letter-spacing: 1px;
+    }
+
+    .editor-role-pill {
+        font-size: 0.8em;
+        padding: 6px 15px;
+    }
+
+    .editor-bio {
+        font-size: 0.9em;
+        line-height: 1.5;
+    }
+
+    .institution-badge-mobile {
+        font-size: 0.95em;
+        padding: 6px 14px;
+    }
+
+    .contact-item {
+        font-size: 0.85em;
+    }
+}
+
+/* Fix para eliminar espacio del navbar superior */
+.navbar {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+    border: none !important;
+}
